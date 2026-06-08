@@ -18,10 +18,10 @@
                 <section class="compose-card">
                     <div class="compose-header">
                         <h1>文字同步</h1>
-                        <span class="hint">訊息保留 10 秒，每 1 秒同步一次</span>
+                        <span class="hint">簡單的文字同步工具</span>
                     </div>
 
-                    <textarea id="txtMessage" placeholder="輸入網址、文字、會議資訊..."></textarea>
+                    <textarea id="txtMessage" placeholder="輸入網址、文字..."></textarea>
 
                     <div class="compose-actions">
                         <button type="button" class="primary-button" onclick="sendMessage()">傳送</button>
@@ -37,7 +37,7 @@
                     </div>
 
                     <div id="messageList" class="message-list">
-                        <div class="empty-message">目前沒有 10 秒內的新訊息</div>
+                        <div class="empty-message">目前沒有新訊息</div>
                     </div>
                 </section>
             </main>
